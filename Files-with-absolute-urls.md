@@ -1,0 +1,1 @@
+The files produced and stored in `**sites/default/files/xmlsitemap**` have absolute urls in the links the generate, this can cause merge conflicts. Be sure to check this before a commit.
